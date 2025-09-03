@@ -1,0 +1,146 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+/* Slide 4 Main Title */
+.slide4-title {
+  text-align: center;
+  margin-top: 40px;
+  color: #fff;
+}
+
+.slide4-heading {
+  font-size: 42px;
+  margin-bottom: 12px;
+  letter-spacing: 2px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 800;
+}
+
+.slide4-description {
+  font-size: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  line-height: 1.6;
+  opacity: 0.9;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* Chat Box Container */
+.slide4-chat-box {
+  background: #f2f2f2;
+  border-radius: 12px;
+  padding: 25px;
+  width: 80%;
+  max-width: 1250px;
+  margin: 20px auto;
+  box-shadow: 0px 5px 25px rgba(0,0,0,0.3);
+}
+
+/* Top Bar */
+.slide4-top-bar {
+  background: #fff;
+  border-radius: 6px;
+  padding: 8px;
+  font-size: 14px;
+  overflow-x: auto;
+  white-space: nowrap;
+  color: #666;
+}
+
+/* Messages */
+.slide4-message {
+  background: #fff;
+  border-radius: 10px;
+  padding: 15px;
+  margin-top: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  box-shadow: 0px 3px 12px rgba(0,0,0,0.1);
+  
+}
+
+.slide4-avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background: #aaa;
+  flex-shrink: 0;
+}
+
+.slide4-content {
+  flex: 1;
+}
+
+.slide4-name {
+  font-weight: bold;
+  font-size: 15px;
+  color: #666;
+}
+
+.slide4-time {
+  font-size: 12px;
+  color: #666;
+  margin-bottom: 8px;
+}
+
+.slide4-text {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #666;
+}
+
+/* Links */
+.slide4-link {
+  color: #2e72e6;
+  text-decoration: underline;
+  position: relative;
+  cursor: pointer;
+}
+
+.slide4-link::after {
+  content: "";
+  display: none;
+  position: absolute;
+  top: 120%;
+  left: 0;
+  width: 350px;
+  height: 110px;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: left;
+  z-index: 10;
+}
+
+.slide4-link-caution:hover::after {
+  display: block;
+  background-image: url("../IMAGES/caution.png");
+}
+
+.slide4-link-warning:hover::after {
+  display: block;
+  background-image: url("../IMAGES/warning.png");
+}
+
+.slide4-link-safe:hover::after {
+  display: block;
+  background-image: url("../IMAGES/safe.png");
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .slide4-message {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .slide4-avatar {
+    margin-bottom: 8px;
+  }
+
+  .slide4-link::after {
+    width: 220px;
+    height: 70px;
+  }
+}

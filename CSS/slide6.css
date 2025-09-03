@@ -1,0 +1,240 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&display=swap');
+.carousel-wrapper-slide6 {
+    display: flex;
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
+    color: #fff;
+
+}
+
+.carousel-slide6 {
+  height: 550px !important;
+  width: 80%;
+  perspective: 120px;
+  margin-top: 10px;
+ 
+  margin-top: 100px;
+
+  
+
+  border-radius: 20px;
+  
+  z-index: 0;           /* 👈 stays at the back */
+  overflow: visible;    /* make sure shadows/glows show */
+  
+}
+
+.carousel-slide6 .carousel-item-slide6 {
+  font-family: 'Montserrat', sans-serif; 
+  width: 400px;
+  height: 500px;
+  padding: 20px;
+
+  /* Updated background + border */
+  background-color: rgba(20, 20, 40, 0.7);
+  border: 1px solid rgba(163, 91, 190, 0.5);
+  border-radius: 8px;
+
+  /* Updated shadow */
+  box-shadow: 20px 20px 22px rgba(0, 0, 0, 0.2),
+              inset 0 0 6px #427A78;
+
+  /* Keep frosted-glass look */
+  backdrop-filter: blur(12px); 
+}
+/*.Title-above {
+  font-family: "Montserrat", sans-serif;
+  font-size: 2.8rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  word-spacing: 4px;
+  color: white;
+  text-align: center;
+  margin-top: 4px;
+ 
+}*/
+.carousel-slide6 .carousel-item-slide6 {
+  min-height: 500px; 
+  height: auto;      
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-top: -90px;
+
+}
+.carousel-title-slide6{
+    font-family: 'Montserrat', sans-serif;
+    font-size: 2.5rem;
+    font-weight: 800;
+    letter-spacing: -1px;
+    margin-top: -0.5px;
+}
+.carousel-text-slide6 {
+  font-family: 'Montserrat', sans-serif;
+  text-align: justify;
+  font-size: 1.5rem;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 15px 0;
+  letter-spacing: 1px; 
+  word-spacing: 5px;
+   padding: 0 20px;            /* add horizontal breathing room */
+}
+
+
+.safety-tips {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  list-style-type: disc;    
+  padding-left: 40px; /* reserve space for bullets */       
+  margin: 15px 0;
+  letter-spacing: 1px;
+  font-size: 1.5rem;
+  word-spacing: 5px;
+ 
+}
+
+.safety-tips li {
+  margin-bottom: 20px;      
+  line-height: 1.6;
+  padding: 0 20px;
+  letter-spacing: 1px; 
+  word-spacing: 5px;
+
+   padding-left: 11px;   /* ✅ add padding only for text */
+  text-indent: 0;       /* ✅ no negative indent */
+  
+}
+
+.protection-steps {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  list-style-type: decimal;   
+  padding-left: 50px;        
+  margin: 20px 0;    
+  letter-spacing: 1px;
+  word-spacing: 5px;
+  font-size: 1.5rem;
+  
+}
+
+.protection-steps li {
+  margin-bottom: 15px;         
+  line-height: 1.6;
+  margin-bottom: 22px;           
+}
+
+.colors-legend-slide6 {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 500;
+  list-style-type: disc;       
+  padding-left: 40px;         
+  margin: 1px 0;              
+  letter-spacing: 1px;
+  word-spacing: 4px;
+  font-size: 1.4rem;
+}
+
+.colors-legend-slide6 li {
+  margin-bottom: 18px;         
+  line-height: 1.6;  
+   padding-left: 20px;            
+}
+
+.colors-legend-slide6 li strong {
+  font-size: 1.7rem;
+  word-spacing: 4px;
+  letter-spacing: -1px;            
+  font-weight: 700;
+  color: #fff;             
+  margin-bottom: 5px;  
+   padding-left: -1px;           
+}
+.center-text {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  list-style-type: decimal;   
+  padding-left: 25px;        
+  margin: 20px 0;    
+  letter-spacing: 1px;
+  word-spacing: 5px;
+  font-size: 1.5rem;
+}
+.download-link {
+    margin-top: 40px; 
+    text-align: center; 
+
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.9rem; 
+    font-weight: 600; 
+    color: #fff ; 
+
+    letter-spacing: px; 
+    word-spacing: 3px;
+    line-height: 1.6; 
+
+    padding: 10px 20px; 
+    border-radius: 8px;
+}
+.carousel-slide6 .carousel-item-slide6 {
+  font-family: 'Montserrat', sans-serif; 
+  width: 600px;   /* ⬅️ wider (was 400px) */
+  height: 550px !important;
+  padding: 30px;  /* more breathing space */
+
+  /* Updated background + border */
+  background: rgba(255, 255, 255, 0.1); /* frosted-glass */
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+
+  /* Modern border */
+  border: 1px solid rgba(255, 255, 255, 0.25);
+
+  /* Shadow */
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.3);
+
+   background-color: rgba(20, 20, 40, 0.7);
+  border: 1px solid rgba(163, 91, 190, 0.5);
+  border-radius: 8px;
+
+  /* Updated shadow */
+  box-shadow: 20px 20px 22px rgba(0, 0, 0, 0.2),
+              inset 0 0 6px #427A78;
+
+  /* Keep frosted-glass look */
+  backdrop-filter: blur(12px); 
+
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+
+.carousel-pagination-slide6 {
+    margin-top: -80px; /* Adjust if needed */
+    text-align: center;
+}
+
+.carousel-pagination-slide6 .dot {
+    display: inline-block;
+    width: 20px; /* wider for bar look */
+    height: 4px; /* shorter height */
+    margin: 0 4px;
+    border-radius: 4px; /* small curve, not fully round */
+    background: rgba(255, 255, 255, 0.6); /* light gray/white */
+    cursor: pointer;
+    border: none; /* no border */
+    box-sizing: border-box;
+    transition: transform 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.carousel-pagination-slide6 .dot.active {
+    background: #a35bbe; /* active color (purple theme) */
+    box-shadow: 0 0 6px #a35bbe;
+    transform: scale(1.05); /* subtle enlargement */
+}
+
+.carousel-pagination-slide6 .dot:hover {
+    background: #c08fd9; /* slightly lighter purple on hover */
+    transform: scale(1.1);
+}
